@@ -39,10 +39,10 @@ animal_id-2
 
 ## Wiki content
 You can find information on the following topics in this wiki:
-1. How to install napari and DMC-BrainMap
-2. How do download the tutorial data
+[1. How to install napari and DMC-BrainMap](https://github.com/hejDMC/napari-dmc-brainmap/wiki/1.-Installing-DMC%E2%80%90BrainMap)
+[2. How do download the tutorial data](https://github.com/hejDMC/napari-dmc-brainmap/wiki/2.-Downloading-tutorial-data)
 3. How to create the params.json file and why you need to do it
-4. How to perform stitching and on what kind of data is supported
+4. How to perform stitching and padding of images
 5. How to perform the preprocessing of stitched images and how to organize your own data to work in DMC-BrainMap
 6. How to register images to a reference atlas
 7. How to segment anatomical objects (cells/injection sites/axonal densities/probes/etc.)
