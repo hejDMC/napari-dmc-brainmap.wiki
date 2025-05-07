@@ -7,7 +7,7 @@ Welcome to the Wiki of the DMC-BrainMap napari plugin!
 This Wiki serves a double purpose of providing new users with a tutorial introducing the key concepts of DMC-BrainMap as well as serving as a reference book for more experienced users.  
 
 ## TL;DR
-You installed DMC-BrainMap and want to directly dive in a use your own data, keep in mind:
+You've installed DMC-BrainMap and want to directly dive in and use your own data, please keep in mind:
 - DMC-BrainMap requires single-channel 16-bit .tif/.tiff images to work (in principle 8-bit also work)
 - DMC-BrainMap requires that your data is organized by animals in separate folders (you can pool data later down the lane)
 - DMC-BrainMap uses 5 channel labels (`dapi`, `green`, `n3`, `cy3`, `cy5`) corresponding to blue, green, orange, red and far red channels. *However, these are only labels, you can assign them as you please. Hence, you can use DMC-BrainMap also for non-fluorescence data given you converted your images to single-channel 16-bit .tif/.tiff images*. Please contact us if you need to use more than 5 channels.
