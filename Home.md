@@ -1,1 +1,51 @@
-This wiki is currently under construction!
+# This wiki is currently under construction!
+
+# Varm välkomna till DMC-BrainMap Wiki!
+
+Welcome to the Wiki of the DMC-BrainMap napari plugin!  
+
+This Wiki serves a double purpose of providing new users with a tutorial introducing the key concepts of DMC-BrainMap as well as serving as a reference book for more experienced users.  
+
+## TL;DR
+You installed DMC-BrainMap and want to directly dive in a use your own data, keep in mind:
+- DMC-BrainMap requires single-channel 16-bit .tif/.tiff images to work (in principle 8-bit also work)
+- DMC-BrainMap requires that your data is organized by animals in separate folders (you can pool data later down the lane)
+- DMC-BrainMap uses 5 channel labels (`dapi`, `green`, `n3`, `cy3`, `cy5`) corresponding to blue, green, orange, red and far red channels. *However, these are only labels, you can assign them as you please. Hence, you can use DMC-BrainMap also for non-fluorescence data given you converted your images to single-channel 16-bit .tif/.tiff images*. Please contact us if you need to use more than 5 channels.
+- It is essential that you structure your data in the following way (hierarchical organization, same name for images in different channels, channel labels are selected by you), **otherwise DMC-BrainMap won't work**:
+```
+animal_id-001
+│
+└───stitched
+│   │
+│   └───dapi
+│   |    │   animal_id-001_001.tiff
+│   |    │   animal_id-001_002.tiff
+|   │    |   animal_id-001_003.tiff
+│   |    │   animal_id-001_004.tiff
+│   |    │   ...
+│   │   
+│   └───green
+│       │   animal_id-001_001.tiff
+│       │   animal_id-001_002.tiff
+│       │   animal_id-001_003.tiff
+│       │   animal_id-001_004.tiff
+│       │   ...
+│   
+animal_id-2
+│   ...
+```
+
+
+
+## Wiki content
+You can find information on the following topics in this wiki:
+1. How to install napari and DMC-BrainMap
+2. How do download the tutorial data
+3. How to create the params.json file and why you need to do it
+4. How to perform stitching and on what kind of data is supported
+5. How to perform the preprocessing of stitched images and how to organize your own data to work in DMC-BrainMap
+6. How to register images to a reference atlas
+7. How to segment anatomical objects (cells/injection sites/axonal densities/probes/etc.)
+8. How to create a results file
+9. How to visualize your data
+10. How to format your spatial transcriptomics data for DMC-BrainMap and how do use it
