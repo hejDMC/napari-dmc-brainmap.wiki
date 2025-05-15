@@ -4,7 +4,7 @@
 
 Welcome to the Wiki of the DMC-BrainMap napari plugin!  
 
-This Wiki serves a double purpose of providing new users with a tutorial introducing the key concepts of DMC-BrainMap as well as serving as a reference book for more experienced users.  
+This Wiki serves a double purpose of providing new users with a tutorial introducing the key concepts of DMC-BrainMap as well as serving as a reference book for more experienced users. We also started to collect [frequently asked questions (FAQs)](https://github.com/hejDMC/napari-dmc-brainmap/wiki/Frequently-asked-questions-(FAQs), so check out this section too.  
 
 ## TL;DR
 You've installed DMC-BrainMap and want to directly dive in and use your own data, please keep in mind:
