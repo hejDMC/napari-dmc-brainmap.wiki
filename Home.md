@@ -42,10 +42,10 @@ You can find information on the following topics in this wiki:
 1. [How to install napari and DMC-BrainMap](https://github.com/hejDMC/napari-dmc-brainmap/wiki/1.-Installing-DMC%E2%80%90BrainMap)
 2. [How do download the tutorial data](https://github.com/hejDMC/napari-dmc-brainmap/wiki/2.-Downloading-tutorial-data)
 3. [How to create the params.json file and why you need to do it](https://github.com/hejDMC/napari-dmc-brainmap/wiki/3.-Creating-a-params.json-file)
-4. How to perform stitching and padding of images
-5. How to perform the preprocessing of stitched images and how to organize your own data to work in DMC-BrainMap
-6. How to register images to a reference atlas
-7. How to segment anatomical objects (cells/injection sites/axonal densities/probes/etc.)
-8. How to create a results file
+4. [How to perform stitching and padding of images](https://github.com/hejDMC/napari-dmc-brainmap/wiki/4.-Padding-(or-stitching)-images)
+5. [How to perform the preprocessing of stitched images and how to organize your own data to work in DMC-BrainMap](https://github.com/hejDMC/napari-dmc-brainmap/wiki/5.-Preprocessing-of-images)
+6. [How to register images to a reference atlas](https://github.com/hejDMC/napari-dmc-brainmap/wiki/6.-Image-registration-using-SHARPy%E2%80%90track)
+7. [How to segment anatomical objects (cells/injection sites/axonal densities/probes/etc.)](https://github.com/hejDMC/napari-dmc-brainmap/wiki/7.-Segmentation-of-anatomical-objects)
+8. [How to create a results file](https://github.com/hejDMC/napari-dmc-brainmap/wiki/8.-Creating-a-results-file)
 9. How to visualize your data
 10. How to format your spatial transcriptomics data for DMC-BrainMap and how do use it
