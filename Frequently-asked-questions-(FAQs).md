@@ -30,6 +30,7 @@ So, in DMC-BrainMap, data is hierarchically organized in folders where the base 
 Do map e.g. segmentation data to an image and the registration results of this image, we have a established a naming convention that devides the name of an image or data file into two components: a `base string` and a `suffix`. The `base strings` are listes in the `image_names.csv` file and are used by DMC-BrainMap to perform aforementioned mapping operations as they are the same across different datasets/images derived from the same image. The `suffix` in turn, characterizes the type of data (is it a stitched image, or segmentation data etc.).  
 As an example, assumming we have this dataset:
 
+```
 animal_id-001
 │
 └───rgb
