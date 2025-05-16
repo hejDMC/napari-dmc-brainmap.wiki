@@ -38,7 +38,7 @@ animal_id-2
 
 
 ## Wiki content
-You can find information on the following topics in this wiki:
+You can find information on the following topics in this wiki:  
 0. [How to install napari and DMC-BrainMap](https://github.com/hejDMC/napari-dmc-brainmap/wiki/0.-Installing-DMC%E2%80%90BrainMap)
 1. [How do download the tutorial data](https://github.com/hejDMC/napari-dmc-brainmap/wiki/1.-Downloading-tutorial-data)
 2. [How to create the params.json file and why you need to do it](https://github.com/hejDMC/napari-dmc-brainmap/wiki/2.-Creating-a-params.json-file)
