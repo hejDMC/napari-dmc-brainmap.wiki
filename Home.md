@@ -1,5 +1,3 @@
-# This wiki is currently under construction!
-
 # Varmt välkomna till DMC-BrainMap Wiki!
 
 Welcome to the Wiki of the DMC-BrainMap napari plugin!  
