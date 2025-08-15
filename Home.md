@@ -47,3 +47,4 @@ You can find information on the following topics in this wiki:
 7. [How to create a results file](https://github.com/hejDMC/napari-dmc-brainmap/wiki/7.-Creating-a-results-file)
 8. [How to visualize your data](https://github.com/hejDMC/napari-dmc-brainmap/wiki/8.-Visualizing-data-with-DMC%E2%80%90BrainMap)
 9. [How to format your spatial transcriptomics data for DMC-BrainMap and how do use it](https://github.com/hejDMC/napari-dmc-brainmap/wiki/9.-Using-spatial-transcriptomics-data-with-DMC%E2%80%90BrainMap)
+10. [Visualizing .swc (single neuron morphology) data using DMC-BrainMap](https://github.com/hejDMC/napari-dmc-brainmap/wiki/10.-Visualizing-.swc-data-using-DMC%E2%80%90BrainMap)
